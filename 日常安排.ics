@@ -21,6 +21,8 @@ DTEND;TZID=Asia/Shanghai:20261230T150000
 DTSTAMP:20261229T083409Z
 UID:sjtu-2027-spring-grab-1@wander
 SEQUENCE:1
+DESCRIPTION:先补习概 MARX1219，再补新时代实践教育 MARX1228
+ 。
 TRANSP:TRANSPARENT
 URL:https://jwc.sjtu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtree
  id=1222&wbnewsid=138561
@@ -52,6 +54,8 @@ DTEND;TZID=Asia/Shanghai:20270104T170000
 DTSTAMP:20261229T083409Z
 UID:sjtu-2027-spring-grab-2@wander
 SEQUENCE:1
+DESCRIPTION:解除专业限制后复查必修余量，1月4日17:00截止
+ 。
 TRANSP:TRANSPARENT
 URL:https://jwc.sjtu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtree
  id=1222&wbnewsid=138561
@@ -130,5 +134,19 @@ DTEND:20261230T093000Z
 DTSTAMP:20261230T061643Z
 UID:4eebf801e2ee5b5e832e94155bbf53d4@course-reminder
 SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:留意交大校内科研机会
+DTSTART;TZID=Asia/Shanghai:20270823T100000
+DTSTAMP:20261231T065046Z
+UID:sjtu-undergraduate-research-20270823@wander
+DESCRIPTION:大一上最后一节习题课上提到：大二前后可以
+ 留意校内科研机会，赵佳老师可能会提供。
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:留意校内科研机会
+TRIGGER:PT0M
+END:VALARM
 END:VEVENT
 END:VCALENDAR
